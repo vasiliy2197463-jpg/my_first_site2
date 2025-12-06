@@ -1,0 +1,31 @@
+*,
+*::after,
+*::before{
+box-sizing: border-box;}
+body{
+    /* background-image: url( 'imeges/6bf063b0a6b5985b8a812385a53d24af.gif'); */
+    background-color: aquamarine;
+    max-width: 100%;
+    margin: 0 auto; 
+}
+div{ position: absolute;
+
+}
+.rot{ left: 100px;}
+.rot1{ left: 200px;}
+.rot2{ left: 300px;}
+.rot3{ left: 400px;}
+.rot4{ left: 500px;}
+.rot5{ left: 600px;}
+.rot6{ left: 700px;}
+.rot7{ left: 800px;}
+.rot8{ left: 900px;}
+.rot9{ left: 1000px;}
+.rot10{ left: 1100px;}
+.rot11{ left: 1200px;}
+.rot12{ left: 1300px;}
+.urt{background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 50%;
+margin-top: 50%;
+justify-content: center;}
